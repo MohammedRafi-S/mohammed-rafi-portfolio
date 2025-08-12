@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Rafi Shaik's Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Font - Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .header-bg {
+            background-image: linear-gradient(to right, #0a214b, #2a5a9c, #0a214b);
+        }
+        .nav-link {
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="header-bg text-white p-6 md:p-4 shadow-lg relative">
+        <div class="container mx-auto flex justify-between items-center flex-wrap md:flex-nowrap">
+            <!-- Logo/Name -->
+            <div class="text-xl md:text-2xl lg:text-3xl font-bold mb-2 md:mb-0">
+                Mohammed Rafi Shaik
+            </div>
+            
+            <!-- Hamburger Menu Button (visible on small screens) -->
+            <button id="menu-button" class="md:hidden focus:outline-none">
+                <svg class="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+
+            <!-- Navigation Menu -->
+            <nav id="mobile-menu" class="hidden md:flex md:space-x-4 lg:space-x-6 text-sm md:text-base font-medium w-full md:w-auto mt-2 md:mt-0">
+                <ul class="flex flex-col md:flex-row space-y-2 md:space-y-0 md:space-x-4 lg:space-x-6 text-center md:text-left">
+                    <li><a href="#interests" class="nav-link block hover:text-blue-200 transition-colors">Area of Interests</a></li>
+                    <li><a href="#skills" class="nav-link block hover:text-blue-200 transition-colors">Skills</a></li>
+                    <li><a href="#education" class="nav-link block hover:text-blue-200 transition-colors">Education</a></li>
+                    <li><a href="#experience" class="nav-link block hover:text-blue-200 transition-colors">Experience</a></li>
+                    <li><a href="#projects" class="nav-link block hover:text-blue-200 transition-colors">Projects</a></li>
+                    <li><a href="#publications" class="nav-link block hover:text-blue-200 transition-colors">Publications</a></li>
+                    <li><a href="#patents" class="nav-link block hover:text-blue-200 transition-colors">Patents</a></li>
+                    <li><a href="#certifications" class="nav-link block hover:text-blue-200 transition-colors">Certifications</a></li>
+                    <li><a href="#contact" class="nav-link block hover:text-blue-200 transition-colors">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="container mx-auto p-4 sm:p-6 lg:p-8 mt-6">
+
+        <!-- Profile Picture Section -->
+        <div class="flex justify-center mb-8">
+            <img 
+                src="Mohammed Rafi Shaik.jpeg" 
+                alt="Mohammed Rafi Shaik" 
+                class="w-48 h-48 rounded-full object-cover border-4 border-white shadow-xl"
+            >
+        </div>
+
+        <!-- About Me Section -->
+        <section id="about" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">About Me</h2>
+            <p class="text-gray-700 leading-relaxed">
+                Hello! I am Mohammed Rafi Shaik, a dedicated professional with a specialization in designing and optimizing AI models for embedded systems, FPGAs, MCUs, and GPUs. I am passionate about integrating AI with hardware optimizations to deliver high-performance and energy-efficient solutions across diverse domains. My professional journey includes a PhD from the Indian Institute of Technology, Hyderabad, and several years of experience as an Assistant Professor.
+            </p>
+        </section>
+        
+        <!-- Area of Interests Section -->
+        <section id="interests" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">Area of Interests</h2>
+            <p class="text-gray-700 leading-relaxed">
+                Specialized in designing and optimizing AI models for embedded systems, field-programmable gate arrays (FPGA), MCUs, and GPUs, enabling high-performance and energy-efficient solutions. Interested in integrating AI with hardware optimizations to deliver innovative solutions across diverse domains.
+            </p>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">Skills</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Languages -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Languages</h3>
+                    <p class="text-gray-600">Python, Verilog, Cuda.</p>
+                </div>
+                <!-- Libraries and Frameworks -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Libraries & Frameworks</h3>
+                    <p class="text-gray-600">TensorFlow, PyTorch, Keras, OpenCV, Scikit-learn.</p>
+                </div>
+                <!-- Data Analysis -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Data Analysis</h3>
+                    <p class="text-gray-600">Pandas, NumPy, Matplotlib, Seaborn.</p>
+                </div>
+                <!-- ML Tools -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">ML Tools</h3>
+                    <p class="text-gray-600">Jupyter Notebook, Spyder, Anaconda, Google Colab.</p>
+                </div>
+                <!-- Hardware Design Tools -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Hardware Design Tools</h3>
+                    <p class="text-gray-600">AMD Xilinx (VIVADO), AURIX Design Studio.</p>
+                </div>
+                <!-- Hardware Platforms -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold mb-2 text-gray-900">Hardware Platforms</h3>
+                    <p class="text-gray-600">Infenion AURIX TC277 MCU, Cortex LPC1768 MCU, Nvidia Jetson Nano GPU, Xilinx Zynq(ZCU104) FPGA, Raspberry Pi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">Education</h2>
+            <div class="space-y-4">
+                <!-- PhD -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">PhD in Microelectronics & VLSI</h3>
+                    <p class="text-gray-600 mt-2">Indian Institute of Technology, Hyderabad (CGPA: 8.45)</p>
+                </div>
+                <!-- M.Tech -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">M.Tech in VLSI System Design</h3>
+                    <p class="text-gray-600 mt-2">Jawaharlal Nehru Technological University, Hyderabad (MEC) (Percentage: 76.8)</p>
+                </div>
+                <!-- B.Tech -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">B.Tech in Electronics & Communication Engineering</h3>
+                    <p class="text-gray-600 mt-2">Jawaharlal Nehru Technological University, Hyderabad (SSITS) (Percentage: 64.95)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">Experience</h2>
+            <div class="space-y-4">
+                <!-- Experience 1 -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Assistant Professor</h3>
+                    <p class="text-gray-600 mt-2">Sreyas Institute of Engineering and Technology, Hyderabad (November 2016 - July 2021)</p>
+                </div>
+                 <!-- Experience 2 -->
+                 <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Assistant Professor</h3>
+                    <p class="text-gray-600 mt-2">Mallareddy Engineering College for Women, Hyderabad (July 2014 September 2016)</p>
+                </div>
+                <!-- Experience 3 -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Assistant Professor</h3>
+                    <p class="text-gray-600 mt-2">S S Institute of Technology, Hyderabad (November 2008 - July 2011)</p>
+                </div>
+                <!-- Experience 4 -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Soft Skills Trainer</h3>
+                    <p class="text-gray-600 mt-2">Jawahar Knowledge Centre (JKC) (December 2008 - August 2008)</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">My Key Projects</h2>
+            <div class="space-y-4">
+                <!-- Project 1 -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Vehicle Speed Prediction for Intelligent Braking System: (Hyundai Mobis)</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>Design an energy-efficient high-precision architecture for vehicle speed prediction using LSTM, GRU, Embedded GRU layers.</li>
+                        <li>Deployed on Infineon Aurix TC277 and ARM Cortex LPC1768 MCUs.</li>
+                        <li>Our models are evaluated based on energy consumption, power, latency, and memory consumption.</li>
+                    </ul>
+                </div>
+                <!-- Project 2 -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Optimized Transformer Encoder Architecture For Edge Computing Applications: (Hyundai Mobis)</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>Developed a novel lightweight transformer-based encoder architecture for road classification objectives.</li>
+                        <li>We have optimized the hardware architecture of the transformer-based encoder architecture. We have optimized the gated liner unit and batch normalization of the architecture, which is suitable for hardware deployment.</li>
+                        <li>We verified our architecture on the Xilinx Zynq ZCU104 evaluation board, Infineon Aurix TC277, LPC 1768 MCU, and Nvidia Jetson Nano GPU.</li>
+                        <li>We have evaluated based on energy consumption, power, latency, and memory footprints.</li>
+                    </ul>
+                </div>
+                <!-- Project 3 -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Fine tuning of Large Language Models and deployment on hardware (Currently working)</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>Employed different methods of parameter efficient fine-tuning the LLMs like LoRa and quantization techniques.</li>
+                        <li>Working on more methods of finetuning to reduce the model size, memory footprint, latency, and speed.</li>
+                    </ul>
+                </div>
+                <!-- New Projects from Image -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Yaw Rate Integrated ConvTrans for Accurate Vehicle Speed Prediction on Edge for Advanced Braking Systems: (Hyundai Mobis)</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>Developed a novel yaw rate integrated convolution transformer architecture for vehicle speed prediction objective.</li>
+                        <li>This model architecture consists of an Yaw Rate model (two CNNs + two GRU layers) integrated with the two convolutions and two attention based transformer architectures to predict the vehicle speed. This yaw rate integration helps us to increase accuracy of the speed predictions especially on curved roads.</li>
+                        <li>We verified our architecture on Infineon Aurix TC277 and Nvidia Jetson nano GPU.</li>
+                        <li>We have evaluated based on energy consumption, power, latency, and memory footprints.</li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Splitting and Interactive-Learning based Vehicle Speed Prediction for Automatic Braking System: (Hyundai Mobis)</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>This study uses a dataset obtained from a Hyundai SUV car, capturing various parameters during operation on different road types. The focus extends to enhancing vehicle speed prediction accuracy by applying state-of-the-art deep learning techniques. The comparative analysis conducted in this study demonstrates the strong performance of the advanced deep-learning models in the vehicle domain.</li>
+                        <li>Developed a novel SCINet architecture for vehicle speed prediction objective. Scinet proved to be robust against various road conditions, demonstrating its capability to handle different road scenarios effectively.</li>
+                        <li>We verified our architecture on Nvidia Jetson Nano GPU.</li>
+                        <li>We have evaluated based on Mean Absolute Error (MAE), Root Mean Square Error (RMSE), and percentage of error above 2.5 Kmph (PE2.5) [newly proposed].</li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Implementation of Rotation and Vectoring CORDIC on FPGA</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>Implemented Rotation and Vectoring Mode CORDIC (Coordinate Rotation Digital Computer) algorithms on FPGA. Optimized the design for efficient computation of trigonometric, hyperbolic, and vectoring functions in hardware.</li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Credit card Fraudulent detection</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>Implemented a variety of machine learning models, Decision Trees, Random Forest, and boosting techniques (such as XGBoost), as well as autoencoder and variational autoencoder models, can be used to compare and enhance the accuracy of fraud detection.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Publications Section -->
+        <section id="publications" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">Publications</h2>
+            <div class="space-y-4">
+                <!-- Publications in a list format -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>SATNet: Low Complexity Encoder-Only Edge Transformer Architecture Design - IEEE Transactions on Consumer Electronics (Under Review)</li>
+                        <li>Yaw Rate Integrated ConvTrans for Accurate Vehicle Speed Prediction on Edge for Advanced Braking Systems - Journal is Under Preparation</li>
+                        <li>Splitting and Interactive-Learning based Vehicle Speed Prediction for Automatic Braking System - Journal is Under Preparation</li>
+                        <li>High-Precision Vehicle Speed Prediction using Transformer-based SATNet Encoder - Journal is Under Preparation</li>
+                        <li>EeeGRU: High-Precision Vehicle Speed Prediction using Energy-Efficient eGRU for Advanced Braking Systems - IEEE MWSCAS, USA (DOI:10.1109/MWSCAS57524.2023.10406089)</li>
+                        <li>Application of Mobile Agent in VANET for Measuring Environmental Data by Using RISC Processor - IJSETR Journal (Online), Volume 3, Issue 5, May 2015, PP 55-61</li>
+                        <li>A Wireless Fall Detection System for Elder Persons - IJMETMR Journal Volume No: 2 (2015), Issue No: 6 (June)</li>
+                        <li>A Novel Multipurpose Smart Wheel Chair with GSM - IJSETR Journal Vol.04, Issue.27, July-2015, Pages:5291-5295</li>
+                        <li>A Novel Error Free Dimensional Projection Coding - IOP Conference (DOI:10.1088/1757-899X/1042/1/012004)</li>
+                        <li>Active In-Hand Object Detection on Robot Using MEMS - IJMETMR Journal, Volume No: 2 (2015), Issue No: 7 (July)</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Patents Section -->
+        <section id="patents" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">Patents</h2>
+            <div class="space-y-4">
+                <!-- Patents from uploaded image -->
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>"Optimized Transformer Encoder Architecture For Edge Computing Applications" filed for an Indian patent with application number "202441075188".</li>
+                        <li>"A METHOD AND SYSTEM FOR PREDICTING A VEHICLE SPEED" filed for an Indian patent with application number "202441075188" for autonomous electric vehicles.</li>
+                        <li>"A Novel Hardware-software Co-Design Transformer Architectures for Vehicle Speed Prediction with YAW Rate for Edge Computing", filed for an Indian patent with application number "202541045975".</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements Section -->
+        <section id="certifications" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl mb-8">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">Certifications, Workshops & Achievements</h2>
+            <div class="space-y-4">
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Completed Courses & Certifications</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>"Semiconductor fabrication 101" from Purdue University, University of Texas at Austin, and Intel Corporation in 2025.</li>
+                        <li>"A beginner's guide to artificial intelligence, machine learning, and cognitive computing" from IBM SkillsBuild by IBM Developer in 2024.</li>
+                        <li>"Data Analytics For Beginners | Introduction To Data Analytics" from IBM SkillsBuild by IBM Developer in 2024.</li>
+                        <li>"Fundamentals of Accelerated Computing with CUDA C/C++" from Nvidia DLI in 2022.</li>
+                        <li>"Fundamentals of Accelerated Computing with CUDA Python" from Nvidia DLI in 2022.</li>
+                        <li>"Fundamentals of Deep Learning" from Nvidia DLI in 2022.</li>
+                        <li>"Building Conversational AI Applications" from Nvidia DLI in 2022.</li>
+                        <li>"Building Transformer-Based Natural Language Processing Applications" from Nvidia DLI in 2022.</li>
+                        <li>"Building Intelligent Recommender Systems" from Nvidia DLI in 2022.</li>
+                        <li>"Accelerating Data Engineering Pipelines" from Nvidia DLI in 2022.</li>
+                        <li>"Fundamentals of Accelerated Data Science" from Nvidia DLI in 2022.</li>
+                        <li>"Fundamentals of Accelerated Data Science" from Nvidia DLI (2022)</li>
+                        <li>"AI and Deep Learning" from 360DigiTMG (July 2020)</li>
+                        <li>"AI for everyone" by Andrew NG, deeplearning.ai (April 2020)</li>
+                        <li>"Programming for everybody (getting started with Python)" by Charles Severance (May 2020)</li>
+                        <li>"How google does machine learning" by google cloud (April 2020)</li>
+                        <li>NPTEL online certification on "Hardware Modelling using Verilog" from IIT Kharagpur (2019)</li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Workshops & FDPs</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+                        <li>"Machine learning and data science" by IEEE Bangalore section (August 2020)</li>
+                        <li>"VLSI IC Design flow" by Anurag University and IEI (May 2020)</li>
+                        <li>"Recent Trends in VLSI Design" organized by LNCTS (2020)</li>
+                        <li>"Core Python: Basics to Advanced" by EXCELR, USA (September 2020)</li>
+                    </ul>
+                </div>
+                <div class="p-4 bg-gray-50 rounded-lg border border-gray-200">
+                    <h3 class="text-xl font-semibold text-gray-900">Achievements</h3>
+                    <ul class="list-disc list-inside text-gray-600 mt-2 space-y-1">
+			<li>Won a bronze medal in cricket at IIT Hyderabad, Milan 2022.</li>
+                        <li>Won a silver medal in national level quiz on "Analog electronics and VLSI Design" by IEEE Communication society, through SNIST in June 2020.</li>
+			<li>Won a best faculty award at sreyas instituite of engineering and technology, in 2019.</li>
+			<li>Won a best faculty award at malla reddy engineering college for women, in 2015.</li>
+
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white p-6 md:p-8 rounded-2xl shadow-xl">
+            <h2 class="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 border-b-2 pb-2">Contact Me</h2>
+            <div class="space-y-4 text-gray-700">
+                <p>I'm always open to new opportunities and collaborations. Feel free to reach out!</p>
+                <div class="flex items-center space-x-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                    </svg>
+                    <span>ee21resch15002@iith.ac.in</span>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 8l2.162-2.162a4 4 0 015.656 5.656l-4.243 4.242-4.242 4.243a4 4 0 01-5.656-5.656l2.162-2.162m0 0a2.5 2.5 0 113.536 3.536L6.536 17.5a2.5 2.5 0 11-3.536-3.536L7.464 10.5m0 0a2.5 2.5 0 113.536-3.536L14.464 10.5a2.5 2.5 0 11-3.536 3.536l-3.536-3.536z" />
+                    </svg>
+                    <span><a href="https://linkedin.com/in/shaik-mohammed-rafi" class="text-blue-600 hover:underline">linkedin.com/in/shaik-mohammed-rafi</a></span>
+                </div>
+                <div class="flex items-center space-x-3">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z" />
+                    </svg>
+                    <span><a href="https://github.com/MohammedRafi-S" class="text-blue-600 hover:underline">github.com/MohammedRafi-S</a></span>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="header-bg text-white text-center p-4 mt-8 shadow-inner">
+        <p class="text-sm font-medium">&copy; 2024 Mohammed Rafi Shaik. All rights reserved.</p>
+    </footer>
+
+    <script>
+        // JavaScript for mobile navigation menu
+        document.addEventListener('DOMContentLoaded', () => {
+            const menuButton = document.getElementById('menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+
+            // Toggle the menu's visibility on button click
+            menuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+            
+            // Close the menu when a link is clicked
+            mobileMenu.querySelectorAll('a').forEach(link => {
+                link.addEventListener('click', () => {
+                    // Only hide on small screens
+                    if (window.innerWidth < 768) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
